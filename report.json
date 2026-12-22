@@ -1,0 +1,133 @@
+{
+  "game_folder": "C:\\Users\\125\\Desktop\\windows",
+  "total_files": 28,
+  "total_size_gb": 14.0,
+  "extensions": {
+    ".dll": 15,
+    ".exe": 3,
+    ".txt": 2,
+    ".ucas": 2,
+    ".utoc": 2,
+    ".py": 1,
+    ".avi": 1,
+    ".pak": 1,
+    ".cur": 1
+  },
+  "interesting_files": [
+    {
+      "path": "Beasthunter2.exe",
+      "size_mb": 0.14,
+      "extension": ".exe"
+    },
+    {
+      "path": "Beasthunter2\\Binaries\\Win64\\Beasthunter2-Win64-Shipping.exe",
+      "size_mb": 120.121,
+      "extension": ".exe"
+    },
+    {
+      "path": "Beasthunter2\\Binaries\\Win64\\OpenImageDenoise.dll",
+      "size_mb": 47.482,
+      "extension": ".dll"
+    },
+    {
+      "path": "Beasthunter2\\Binaries\\Win64\\tbb.dll",
+      "size_mb": 0.219,
+      "extension": ".dll"
+    },
+    {
+      "path": "Beasthunter2\\Binaries\\Win64\\tbb12.dll",
+      "size_mb": 0.295,
+      "extension": ".dll"
+    },
+    {
+      "path": "Beasthunter2\\Binaries\\Win64\\tbbmalloc.dll",
+      "size_mb": 0.068,
+      "extension": ".dll"
+    },
+    {
+      "path": "Beasthunter2\\Binaries\\Win64\\D3D12\\D3D12Core.dll",
+      "size_mb": 5.37,
+      "extension": ".dll"
+    },
+    {
+      "path": "Beasthunter2\\Content\\Paks\\Beasthunter2-Windows.pak",
+      "size_mb": 9.728,
+      "extension": ".pak"
+    },
+    {
+      "path": "Beasthunter2\\Content\\Paks\\Beasthunter2-Windows.ucas",
+      "size_mb": 14044.546,
+      "extension": ".ucas"
+    },
+    {
+      "path": "Beasthunter2\\Content\\Paks\\Beasthunter2-Windows.utoc",
+      "size_mb": 7.748,
+      "extension": ".utoc"
+    },
+    {
+      "path": "Beasthunter2\\Content\\Paks\\global.ucas",
+      "size_mb": 2.085,
+      "extension": ".ucas"
+    },
+    {
+      "path": "Beasthunter2\\Content\\Paks\\global.utoc",
+      "size_mb": 0.001,
+      "extension": ".utoc"
+    },
+    {
+      "path": "Engine\\Binaries\\ThirdParty\\DbgHelp\\dbghelp.dll",
+      "size_mb": 2.135,
+      "extension": ".dll"
+    },
+    {
+      "path": "Engine\\Binaries\\ThirdParty\\MsQuic\\v220\\win64\\msquic.dll",
+      "size_mb": 2.434,
+      "extension": ".dll"
+    },
+    {
+      "path": "Engine\\Binaries\\ThirdParty\\NVIDIA\\NVaftermath\\Win64\\GFSDK_Aftermath_Lib.x64.dll",
+      "size_mb": 1.794,
+      "extension": ".dll"
+    },
+    {
+      "path": "Engine\\Binaries\\ThirdParty\\Ogg\\Win64\\VS2015\\libogg_64.dll",
+      "size_mb": 0.062,
+      "extension": ".dll"
+    },
+    {
+      "path": "Engine\\Binaries\\ThirdParty\\Vorbis\\Win64\\VS2015\\libvorbisfile_64.dll",
+      "size_mb": 0.052,
+      "extension": ".dll"
+    },
+    {
+      "path": "Engine\\Binaries\\ThirdParty\\Vorbis\\Win64\\VS2015\\libvorbis_64.dll",
+      "size_mb": 1.65,
+      "extension": ".dll"
+    },
+    {
+      "path": "Engine\\Binaries\\ThirdParty\\Windows\\XAudio2_9\\x64\\xaudio2_9redist.dll",
+      "size_mb": 0.824,
+      "extension": ".dll"
+    },
+    {
+      "path": "Engine\\Extras\\Redist\\en-us\\UEPrereqSetup_x64.exe",
+      "size_mb": 48.123,
+      "extension": ".exe"
+    },
+    {
+      "path": "Engine\\Plugins\\Marketplace\\Voxel\\Source\\ThirdParty\\VoxelEmbree3\\Win64\\lib\\embree3.dll",
+      "size_mb": 29.21,
+      "extension": ".dll"
+    },
+    {
+      "path": "Engine\\Plugins\\Marketplace\\Voxel\\Source\\ThirdParty\\VoxelEmbree3\\Win64\\lib\\tbb.dll",
+      "size_mb": 0.253,
+      "extension": ".dll"
+    },
+    {
+      "path": "Engine\\Plugins\\Marketplace\\Voxel\\Source\\ThirdParty\\VoxelEmbree3\\Win64\\lib\\tbbmalloc.dll",
+      "size_mb": 0.121,
+      "extension": ".dll"
+    }
+  ]
+}
